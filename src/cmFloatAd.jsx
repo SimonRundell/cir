@@ -2,7 +2,7 @@
  * CMFloatAd
  *
  * Floating branding banner – hover to expand full contact details.
- * Modified for Exeter College by Rebecca Hingston, Dept of Cybersecurity and Digital Technologies.
+ * Modified for Exeter College by Simon Rundell, Dept of Cybersecurity and Digital Technologies.
  *
  * SELF CONTAINED COMPONENT - DO NOT SPLIT UP.
  * This file is dropped as-is into other projects, so it must not depend on
@@ -144,10 +144,10 @@ export default function CMFloatAd({ color = '#334155', bgColor = '#f8fafc' }) {
         <img alt="Exeter College" src={CM_LOGO} height="35" width="85" className="cm-float-ad__logo" />
         {!isMobile && (
           <span>
-            &copy; {currentYear} Designed and Created by Rebecca Hingston, Dept of Cybersecurity and Digital Technologies,
+            &copy; {currentYear} Designed and Created by Simon Rundell, Dept of Cybersecurity and Digital Technologies,
             Exeter College, Hele Road, Exeter EX4 4JS. | Tel: 01392 400500 | eMail:{' '}
-            <a href="mailto:rebeccahingston@exe-coll.ac.uk" className="cm-float-ad__link">
-              rebeccahingston@exe-coll.ac.uk
+            <a href="mailto:simonrundell@exe-coll.ac.uk" className="cm-float-ad__link">
+              simonrundell@exe-coll.ac.uk
             </a>
           </span>
         )}
@@ -158,11 +158,11 @@ export default function CMFloatAd({ color = '#334155', bgColor = '#f8fafc' }) {
             animating closed like the expand does. */}
         {isMobile && (
           <div className="cm-float-ad__mobile-detail">
-            <span>&copy; {currentYear} Rebecca Hingston, Dept of Cybersecurity and Digital Technologies</span>
+            <span>&copy; {currentYear} Simon Rundell, Dept of Cybersecurity and Digital Technologies</span>
             <span>Exeter College, Hele Road, Exeter EX4 4JS.</span>
             <span>Tel: 01392 400500</span>
-            <a href="mailto:rebeccahingston@exe-coll.ac.uk" className="cm-float-ad__link">
-              rebeccahingston@exe-coll.ac.uk
+            <a href="mailto:simonrundell@exe-coll.ac.uk" className="cm-float-ad__link">
+              simonrundell@exe-coll.ac.uk
             </a>
           </div>
         )}
